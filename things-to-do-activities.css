@@ -1,0 +1,5 @@
+/* Scoped additions only; original site CSS remains unchanged. */
+.activities-photo { margin: 1.25rem 0 1.5rem; max-width: 100%; }
+.activities-photo img { display:block; width:100%; height:auto; max-width:100%; border-radius:12px; }
+.activities-emblem { display:block; width:100px; max-width:25%; height:auto; margin:1rem 0 1.5rem; }
+@media (max-width:640px) { .activities-photo {margin:1rem 0;} .activities-photo img {border-radius:8px;} }
